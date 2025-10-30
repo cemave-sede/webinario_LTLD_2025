@@ -2,9 +2,11 @@
   {
     "listing": "/apresentacoes.html",
     "items": [
-      "/posts/diversidade_cerrado/index.html",
-      "/posts/monitoramento_zenaida/index.html",
-      "/posts/pesquisa/index.html"
+      "/posts/01-rafael/index.html",
+      "/posts/02-marcia/index.html",
+      "/posts/03-larissa_tinoco/index.html",
+      "/posts/04-larissa_biasotto/index.html",
+      "/posts/05-luciana/index.html"
     ]
   }
 ]

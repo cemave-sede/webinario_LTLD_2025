@@ -1,0 +1,29 @@
+{
+    "id": "2E3BDEF9",
+    "path": "~/Projetos_R/webinario_LTLD_2025/home.qmd",
+    "project_path": "home.qmd",
+    "type": "quarto_markdown",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1761828978773.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "rmdVisualMode": "true",
+        "rmdVisualWrapConfigured": "true",
+        "source_window_id": "",
+        "Source": "Source",
+        "docOutlineVisible": "1",
+        "rmdVisualCollapsedChunks": "",
+        "rmdVisualModeLocation": "23:0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1732539634,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1732539634,
+    "read_only": false,
+    "read_only_alternatives": []
+}

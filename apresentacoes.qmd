@@ -1,5 +1,5 @@
 ---
-title: "VI Seminário Interno de Pesquisa CEMAVE"
+title: "Webinário - Interações entre Fauna Silvestre e Linhas de Energia"
 listing:
   contents: posts
   sort: "date desc"
@@ -10,10 +10,3 @@ listing:
 page-layout: full
 title-block-banner: true
 ---
-
-
-
-
- 
- 
- 

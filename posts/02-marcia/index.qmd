@@ -1,0 +1,17 @@
+---
+title: " "
+author: "Marcia M. de A. Jardim "
+date: "2025-10-30"
+categories: [eletroplessão, choques elétricos, budios,primatas,impactos, linhas de transmissão,linhas de distribuição]
+image: "marcia.JPG"
+---
+
+<center>
+
+Os bugios e os choques elétricos no Rio Grande do Sul
+
+<iframe src="../../apresentacoes/Marcia.pdf" width="100%" height="600px">
+
+</iframe>
+
+</center>

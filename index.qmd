@@ -16,6 +16,8 @@ title: " "
     #   href: https://github.com
 ---
 
-![](imagens/cartaz_evento.JPG){fig-align="center"}
+</br>
 
+</br>
 
+![](imagens/capa_webinario.jpeg){fig-align="center" width="500"}
