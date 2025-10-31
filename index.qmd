@@ -18,6 +18,16 @@ title: " "
 
 </br>
 
+<center>
+
+---
+
+### **Clique na imagem para assistir ao evento**
+
+---
+
+</center>
+
 </br>
 
-![](imagens/capa_webinario.jpeg){fig-align="center" width="500"}
+<center><a href="https://www.youtube.com/c/CEMAVEICMBio" target="_blank"> <img src="imagens/capa_webinario.jpeg" alt="imagem capa do site" width="500"/> </a></center>

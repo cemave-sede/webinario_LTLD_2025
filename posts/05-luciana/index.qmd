@@ -3,7 +3,7 @@ title: " "
 author: "Luciana Khoury"
 date: "2025-10-30"
 categories: [eletroplessão, eletrocussão, legislação ambiental, impactos, avifauna]
-image: "em_breve.JPG"
+image: "nao_disponivel.jpg"
 ---
 
 <center>
