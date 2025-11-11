@@ -2,7 +2,7 @@
 title: " "
 author: "Marcia M. de A. Jardim "
 date: "2025-10-30"
-categories: [eletroplessão, choques elétricos, budios,primatas,impactos, linhas de transmissão,linhas de distribuição]
+categories: [eletroplessão, choques elétricos, bugios,primatas,impactos, linhas de transmissão,linhas de distribuição]
 image: "marcia.JPG"
 ---
 

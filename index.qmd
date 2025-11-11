@@ -30,4 +30,4 @@ title: " "
 
 </br>
 
-<center><a href="https://www.youtube.com/c/CEMAVEICMBio" target="_blank"> <img src="imagens/capa_webinario.jpeg" alt="imagem capa do site" width="500"/> </a></center>
+<center><a href="https://youtu.be/41TB2sTJeQY?si=lt6FUwPo2Uz6AWue" target="_blank"> <img src="imagens/capa_webinario.jpeg" alt="imagem capa do site" width="500"/> </a></center>
